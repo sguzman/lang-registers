@@ -35,3 +35,7 @@ Use for tutorials, research explanations and technical essays. Avoid removing ne
 - Next: test paired explanations against general academic prose for clarity and fidelity.
 
 The user confirmed the accessible example in the [calibration passages](../../campaigns/contemporary-academic-calibration/examples.md) matches the intended style.
+
+## Reading lists
+
+See the [annotated reading lists](../../docs/reading-lists.md) for examples and suggested starting passages.
