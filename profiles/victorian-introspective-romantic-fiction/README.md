@@ -1,6 +1,6 @@
 # Victorian introspective romantic fiction
 
-Status: candidate for personal calibration. User label: Victorian 19th-century literature, especially introspective and verbose romantic fiction.
+Status: user-calibrated working profile. User label: Victorian 19th-century literature, especially introspective and verbose romantic fiction.
 
 ## Scope
 
@@ -10,7 +10,8 @@ English-language Victorian narrative prose, approximately 1837–1901, with an i
 
 | Dimension | Guidance |
 | --- | --- |
-| Interior life | Follow a feeling through doubt, recollection, self-correction and moral judgment. |
+| Interior life | Treat the self as an object of sustained scrutiny. Follow feelings through doubt, recollection and moral judgment. |
+| Self-victimhood | Explore the narrator’s sense of being wounded or unfairly treated, including the lingering pleasure of rehearsing that suffering. Allow ambiguity about the narrator’s judgment. |
 | Syntax | Allow long, balanced or winding sentences with clear relationships among clauses. Alternate with short sentences at moments of recognition. |
 | Diction | Use precise, slightly elevated vocabulary and occasional period-appropriate turns of phrase. |
 | Setting | Let objects, weather and rooms influence the character's perception. |
@@ -37,4 +38,4 @@ Avoid indiscriminate archaic pronouns, random antiquated spelling and ornamental
 
 ## Calibration
 
-Ask whether the sample matches the desired style and whether first-person intimacy, narrator commentary or heightened romantic intensity should dominate.
+The user confirmed the sample strongly matches the intended style. They especially value intense fascination with the self as subject and indulgence in self-victimhood. Favor sustained self-examination and romantic self-dramatization. The balance of first-person narration and external commentary remains open.
