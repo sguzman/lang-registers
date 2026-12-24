@@ -39,3 +39,7 @@ Avoid indiscriminate archaic pronouns, random antiquated spelling and ornamental
 ## Calibration
 
 The user confirmed the sample strongly matches the intended style. They especially value intense fascination with the self as subject and indulgence in self-victimhood. Favor sustained self-examination and romantic self-dramatization. The balance of first-person narration and external commentary remains open.
+
+## Reading lists
+
+See the [annotated reading lists](../../docs/reading-lists.md) for examples and suggested starting passages.
