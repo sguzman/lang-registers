@@ -1,12 +1,12 @@
 # Contemporary general academic English
 
-Status: researched draft, pending personal calibration. User label: 2020s general academic.
+Status: user-calibrated working profile. User label: 2020s general academic.
 
 ## Working definition
 
 Contemporary scholarly English for an educated reader who can follow a sustained argument and is familiar with the broad subject. It uses precise terminology, explicit reasoning, proportionate qualification and evidence. The default assumes some background and explains uncommon terms when they become necessary.
 
-This is a practical target for writing across projects. Published academic prose varies considerably by discipline, genre and audience. The proposed middle level is an editorial choice awaiting the user's calibration.
+This is a practical target for writing across projects. Published academic prose varies considerably by discipline, genre and audience. The user confirmed that the general academic example matches the intended register.
 
 ## Boundaries
 
@@ -39,4 +39,4 @@ Outside the default are casual conversation, promotional copy, highly compressed
 
 ## Evidence and calibration
 
-See [published examples](sources.md) and the [calibration passages](../../campaigns/contemporary-academic-calibration/examples.md). The latter are original illustrations. The user's preferred balance remains open.
+See [published examples](sources.md) and the [calibration passages](../../campaigns/contemporary-academic-calibration/examples.md). The user confirmed the general academic illustration as a match.
