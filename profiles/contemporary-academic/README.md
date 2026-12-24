@@ -40,3 +40,7 @@ Outside the default are casual conversation, promotional copy, highly compressed
 ## Evidence and calibration
 
 See [published examples](sources.md) and the [calibration passages](../../campaigns/contemporary-academic-calibration/examples.md). The user confirmed the general academic illustration as a match.
+
+## Reading lists
+
+See the [annotated reading lists](../../docs/reading-lists.md) for examples and suggested starting passages.
