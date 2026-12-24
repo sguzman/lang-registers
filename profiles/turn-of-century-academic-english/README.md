@@ -46,3 +46,7 @@ Original period-inspired illustration using the same modern caching concept:
 The conditional inversion, measured cadence and explicit logical connection are proposed stylistic choices. The technology is modern. This is not a historical quotation.
 
 The user enthusiastically confirmed the period-inspired caching example as matching the intended register.
+
+## Reading lists
+
+See the [annotated reading lists](../../docs/reading-lists.md) for examples and suggested starting passages.
