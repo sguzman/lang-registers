@@ -28,3 +28,7 @@ Use for historically situated religious rhetoric. Avoid indiscriminate thee/thou
 
 - John Winthrop, attributed, *A Modell of Christian Charity* (1630), [Hanover College transcription](https://history.hanover.edu/courses/excerpts/111winthrop.html). Evidence for covenant language, enumerated reasons and collective exhortation. Attribution and delivery circumstances warrant care.
 - Next: compare sermons by other Puritan writers and secular correspondence to test which features belong to genre.
+
+## Reading lists
+
+See the [annotated reading lists](../../docs/reading-lists.md) for examples and suggested starting passages.
