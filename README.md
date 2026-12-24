@@ -26,3 +26,7 @@ Keep project-specific writing in its home project. Link to relevant profiles her
 ## Current state
 
 Five initial profiles are indexed. The [first campaign](campaigns/first-five/README.md) records their scopes and a comparison of the academic profiles. Deeper validation remains proposed.
+
+## Reading lists
+
+See the [annotated reading lists](docs/reading-lists.md) for examples and suggested starting passages.
