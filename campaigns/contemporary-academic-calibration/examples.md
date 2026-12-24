@@ -45,3 +45,15 @@ The person who makes a decision may have formal authority. Someone else may stil
 ## Calibration choices
 
 For each pair, mark general academic, accessible, or a mixture. Note any phrasing that feels too stiff, too conversational or too compressed. The preferred balance can vary with the intended audience.
+
+## Historical comparison
+
+## Turn-of-the-century formal academic English
+
+Original period-inspired illustration using the same modern caching concept:
+
+“Where the results of a calculation are retained for subsequent use, the advantage thus obtained will depend in large measure upon the labour of reproducing them. Should the conditions under which they were obtained have meanwhile undergone alteration, a fresh calculation may after all be necessary.”
+
+The conditional inversion, measured cadence and explicit logical connection are proposed stylistic choices. The technology is modern. This is not a historical quotation.
+
+See the [historical profile](../../profiles/turn-of-century-academic-english/README.md) for period references.
