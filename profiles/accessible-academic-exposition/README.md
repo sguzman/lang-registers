@@ -1,6 +1,6 @@
 # Accessible academic exposition
 
-Status: initial profile. User label: general academic lite.
+Status: user-calibrated working profile. User label: general academic lite.
 
 ## Scope
 
@@ -33,3 +33,5 @@ Use for tutorials, research explanations and technical essays. Avoid removing ne
 - [Queen's University Offroad Robotics technical writing guidance](https://www.queensu.ca/offroad-robotics/learning/tips-technical-writing) treats mathematical expressions as part of sentences.
 - [Caltech data documentation guidance](https://library.caltech.edu/data-accessibility/documentation) recommends plain language for broad accessibility.
 - Next: test paired explanations against general academic prose for clarity and fidelity.
+
+The user confirmed the accessible example in the [calibration passages](../../campaigns/contemporary-academic-calibration/examples.md) matches the intended style.
