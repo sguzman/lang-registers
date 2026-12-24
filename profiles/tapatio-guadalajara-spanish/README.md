@@ -30,3 +30,7 @@ Avoid caricature, excessive slang and assumptions about all residents. Age, soci
 - [Study of o sea in Guadalajara](https://www.scielo.cl/scielo.php?pid=S0718-93032025000200019&script=sci_arttext) (2025) describes 72 interviews and analyzes reformulation.
 - [PRESEEA access conditions](https://preseea.uah.es/corpus-preseea) restrict corpus material to research and require attribution. Do not reuse corpus material commercially.
 - Next: compare local evidence with other Mexican varieties and study recordings for prosody.
+
+## Reading lists
+
+See the [annotated reading lists](../../docs/reading-lists.md) for examples and suggested starting passages.
