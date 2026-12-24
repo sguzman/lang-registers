@@ -1,30 +1,42 @@
 # Contemporary general academic English
 
-Status: initial profile. User label: 2020s general academic.
+Status: researched draft, pending personal calibration. User label: 2020s general academic.
 
-## Scope
+## Working definition
 
-Contemporary English scholarly prose for readers with some academic preparation. Covers general conventions across disciplines, with discipline-specific extensions recorded separately. Language can be adapted to other languages after study.
+Contemporary scholarly English for an educated reader who can follow a sustained argument and is familiar with the broad subject. It uses precise terminology, explicit reasoning, proportionate qualification and evidence. The default assumes some background and explains uncommon terms when they become necessary.
 
-## Features
+This is a practical target for writing across projects. Published academic prose varies considerably by discipline, genre and audience. The proposed middle level is an editorial choice awaiting the user's calibration.
 
-| Dimension | Working guidance |
+## Boundaries
+
+| Dimension | Proposed default |
 | --- | --- |
-| Vocabulary | Use precise terms and define unfamiliar concepts when needed |
-| Syntax | Clear sentences with qualifications proportionate to the claim |
-| Discourse | State the question, support claims with evidence, explain limitations |
-| Stance | Distinguish findings, interpretations and uncertainty |
-| Medium | Follow the relevant journal, essay or report conventions |
+| Time | 2020s usage, without deliberately dated vocabulary |
+| Language | English in this profile; adapt and investigate other languages separately |
+| Audience | University-level reader with general subject familiarity |
+| Genre | Scholarly exposition, essays and research summaries |
+| Formality | Professional and composed; first person is acceptable when useful |
+| Technical density | Moderate. Retain necessary disciplinary terms and define unfamiliar ones. |
+| Mathematics | Include notation when it carries the argument. Define symbols and explain the result as the audience requires. |
+| Evidence | Attribute claims and distinguish observation, inference and speculation. |
 
-## Illustration
+Outside the default are casual conversation, promotional copy, highly compressed specialist proofs, and elementary step-by-step tutorials. These can be appropriate in their own contexts.
 
-Original example: “The results suggest that the intervention reduced errors. The estimate remains uncertain because the sample was small.”
+## Writing guidance
 
-## Use and cautions
+- State the claim and make its connection to the evidence visible.
+- Prefer precise verbs and familiar words where they preserve meaning.
+- Use field terms when they add precision. Avoid inflated abstractions and stock academic filler.
+- Vary sentence length. Break up clauses when the relationship becomes difficult to follow.
+- Qualify conclusions in proportion to the evidence. Use direct statements for well-established facts.
+- Use citations appropriate to the task. Do not invent sources or imply unsupported certainty.
+- Choose active or passive voice according to what the reader needs to track.
 
-Suitable for scholarly discussion and research summaries. Density, citation conventions and mathematical notation depend on the field and audience.
+## Neighboring profiles
 
-## Sources
+[Accessible academic exposition](../accessible-academic-exposition/README.md) assumes less background and spends more space developing intuition. [Turn-of-the-century formal academic English](../turn-of-century-academic-english/README.md) deliberately anchors its voice in a historical period.
 
-- Douglas Biber and colleagues' corpus tradition informs comparisons of academic prose. [Disciplinary variation and structural complexity](https://www.benjamins.com/catalog/scl.66.03gra) reports differences across disciplines. The linked abstract is a starting point, and does not establish a single universal style.
-- Next: collect recent examples from multiple disciplines before treating features as frequency claims.
+## Evidence and calibration
+
+See [published examples](sources.md) and the [calibration passages](../../campaigns/contemporary-academic-calibration/examples.md). The latter are original illustrations. The user's preferred balance remains open.
