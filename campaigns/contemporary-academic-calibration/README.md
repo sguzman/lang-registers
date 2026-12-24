@@ -10,8 +10,8 @@ Bound the 2020s general academic profile using recent scholarly examples and tes
 - [x] Record source observations and limitations in [sources](../../profiles/contemporary-academic/sources.md)
 - [x] Define scope and writing guidance in the [profile](../../profiles/contemporary-academic/README.md)
 - [x] Provide [paired calibration examples](examples.md)
-- [ ] Obtain user's preference on the proposed boundaries
+- [x] Obtain user's preference on the proposed boundaries
 
 ## Status
 
-Research and draft complete. The intended personal style remains provisional until the user responds to the calibration examples.
+Complete. The user confirmed both general academic and accessible academic examples. The more formal example prompted a separate historical comparison.
