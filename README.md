@@ -7,6 +7,7 @@ A working library for studying language registers and choosing how to communicat
 - [Register profiles](profiles/README.md) describe how a register works and when to use it.
 - [Campaigns](campaigns/README.md) organize bounded studies across profiles.
 - [Research queue](QUEUE.md) tracks proposed work and its status.
+- [Shared register examples](docs/register-comparisons.md) compare the same scenarios across profiles.
 - [Method](docs/method.md) explains how to study and compare registers.
 - [Templates](templates/) provide starting points for new studies.
 
