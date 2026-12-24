@@ -1,9 +1,12 @@
 # Research queue
 
-Record proposed profiles and campaigns here before starting a study. Preserve the user's wording and clarify ambiguous scope when it matters.
+| Item | Status | Notes |
+| --- | --- | --- |
+| [First five inventory](campaigns/first-five/README.md) | Complete | Initial profiles and comparison recorded |
+| [Puritan New England English, circa 1630](profiles/puritan-new-england-1630/README.md) | Proposed | Deeper study as prioritized |
+| [Turn-of-the-century formal academic English](profiles/turn-of-century-academic-english/README.md) | Proposed | Deeper study as prioritized |
+| [Contemporary general academic English](profiles/contemporary-academic/README.md) | Proposed | Deeper study as prioritized |
+| [Contemporary Tapatío Spanish](profiles/tapatio-guadalajara-spanish/README.md) | Proposed | Deeper study as prioritized |
+| [Accessible academic exposition](profiles/accessible-academic-exposition/README.md) | Proposed | Deeper study as prioritized |
 
-| Item | Type | Priority | Status | Notes |
-| --- | --- | --- | --- | --- |
-| First list of register profiles | Intake | — | Awaiting user list | No profiles have been specified yet |
-
-Statuses are proposed, planned, active, complete, or blocked. Record the reason for a block and link to the resulting profile or campaign when complete.
+Statuses are proposed, planned, active, complete, or blocked. Record the reason for a block and link results. No order for deeper studies has been approved.
