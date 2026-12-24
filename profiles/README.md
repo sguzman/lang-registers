@@ -1,13 +1,11 @@
 # Register profiles
 
-No profiles have been commissioned yet. Add one directory per agreed register, using [the profile template](../templates/profile.md).
-
-Use stable lowercase hyphenated names. Distinguish register from dialect, language, genre, and individual style. A profile can describe their intersection when useful.
-
-## Index
-
 | Profile | Language or variety | Status |
 | --- | --- | --- |
-| None yet | — | — |
+| [Puritan New England English, circa 1630](puritan-new-england-1630/README.md) | English · historical religious prose | Initial |
+| [Turn-of-the-century formal academic English](turn-of-century-academic-english/README.md) | English · 1890–1910, provisional | Initial |
+| [Contemporary general academic English](contemporary-academic/README.md) | English · scholarly prose | Initial |
+| [Contemporary Tapatío Spanish](tapatio-guadalajara-spanish/README.md) | Spanish · Guadalajara, Mexico | Initial |
+| [Accessible academic exposition](accessible-academic-exposition/README.md) | English initially · adaptable | Initial |
 
-Link related profiles and record where the boundary is uncertain.
+Profiles can overlap. Distinguish register, dialect, language, genre and individual style. Use stable lowercase hyphenated names and link related profiles.
