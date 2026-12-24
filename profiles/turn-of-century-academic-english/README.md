@@ -1,6 +1,6 @@
 # Turn-of-the-century formal academic English
 
-Status: candidate for calibration. User label: 1900 formal academic. Working name pending any preferred models.
+Status: user-calibrated working profile. User label: 1900 formal academic. Working name pending any preferred models.
 
 ## Scope
 
@@ -45,4 +45,4 @@ Original period-inspired illustration using the same modern caching concept:
 
 The conditional inversion, measured cadence and explicit logical connection are proposed stylistic choices. The technology is modern. This is not a historical quotation.
 
-The user has requested a sample of this separate register. Personal calibration remains open.
+The user enthusiastically confirmed the period-inspired caching example as matching the intended register.
