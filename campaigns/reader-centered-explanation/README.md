@@ -11,7 +11,8 @@ Develop a speculative English register for educational literature that feels att
 - [x] Record evidence and limits in the profile.
 - [x] Record the reader’s preference for conversation and emotional salience, and revise the profile.
 - [x] Add a combined passage to the [comparison](examples.md).
-- [ ] Gather impressions of the revised passage when the reader wishes to continue.
+- [x] Prepare a [short reading pilot](pilot-01.md) with two placements of emotional reflection.
+- [ ] Gather impressions of the pilot when the reader wishes to continue.
 
 ## Scope
 
@@ -23,4 +24,4 @@ The reader prefers conversational inclusion and the emotional salience of B. C a
 
 ## Status
 
-Active. The revised profile and passage D are ready for another reading. Continue from the reader’s impressions when available. Keep assessment work parked.
+Active. The two pilot passages are ready to read. Use voluntary impressions to revise the profile. Keep assessment work parked.
