@@ -1,6 +1,6 @@
 # Reader-centered explanatory prose
 
-Status — speculative working profile, awaiting reader feedback.
+Status — speculative working profile, with initial reader preferences recorded.
 
 ## Scope
 
@@ -10,13 +10,19 @@ Contemporary English for sustained educational reading, especially technical sub
 
 | Dimension | Proposed guidance |
 | --- | --- |
-| Address | Speak to the reader occasionally as a capable partner. Use “you” where it locates a decision or a point of confusion. Avoid manufactured intimacy. |
+| Address | Use a conversational voice that includes the reader in the unfolding explanation. Address them as a capable partner and make room for an implied exchange. Avoid manufactured intimacy. |
 | Vocabulary | Keep the proper technical term. Explain it at the point where it earns its place, using familiar words alongside it. |
 | Syntax | Alternate a spacious explanatory sentence with a short sentence at a moment of recognition. Keep the relationships between clauses visible. |
-| Sequence | Begin with a concrete reason to care, trace the mechanism in small connected steps, then return to the original idea in fresh words. |
-| Emotional tone | Notice where a reader might reasonably lose the thread. Supply the missing connection without implying that confusion is a personal failing. |
+| Sequence | Begin with a concrete reason to care, trace the mechanism in connected steps, then return to the original idea. Keep the reasoning explicit within the conversation or beside it. |
+| Emotional tone | Give the prose emotional salience through the stakes of the idea. Where appropriate, allow a moment of tension and release, or a reflective passage that offers catharsis. Notice where a reader might lose the thread and supply the missing connection. |
 | Examples | Reuse one example long enough to develop it. Let the details carry the explanation and keep decorative narrative subordinate to the idea. |
 | Depth | Preserve assumptions, edge cases and uncertainty. Adjust pacing and explicitness before shortening the substance. |
+
+## Reader feedback
+
+The reader prefers a conversational tone and the emotional salience of the reflective passage. The step-by-step passage felt insufficient on its own. Its explicit reasoning may work when the surrounding prose includes the reader in the conversation and provides emotional resonance or catharsis.
+
+This is a preference for the experience of the prose. It does not establish which version improves later recall. The next draft should preserve the mechanism and technical depth while trying a warmer, more reflective voice. How much emotional expression belongs in a technical explanation remains open.
 
 ## A possible passage
 
@@ -24,11 +30,11 @@ Suppose you have already asked a program for a result that takes a long time to 
 
 The useful question is how long the copy can be trusted. If the original changes, the saved result may no longer describe it. A cache can expire or invalidate the entry, but the details determine when a reader might still see an older value. The shortcut saves work only while its freshness is good enough for the operation.
 
-This is original illustrative prose. See the [first comparison](../../campaigns/reader-centered-explanation/examples.md) for alternatives with the same technical content.
+This is original illustrative prose. See the [comparison and revised passage](../../campaigns/reader-centered-explanation/examples.md) for alternatives with the same technical content.
 
 ## Boundaries
 
-Do not claim to know what a reader feels, promise retention, or use praise as a substitute for explanation. Avoid repetitive reassurance, invented personal details and a story that competes with the subject. If a passage needs mathematics or code, explain the actual steps and assumptions. There is no required quiz, exercise or response embedded in the reading.
+Do not claim to know what a reader feels, promise retention, or use praise as a substitute for explanation. Avoid repetitive reassurance, invented personal details and a story that competes with the subject. Emotional passages can be separate from the technical steps when that makes the explanation easier to follow. If a passage needs mathematics or code, explain the actual steps and assumptions. There is no required quiz, exercise or response embedded in the reading.
 
 ## Evidence and uncertainty
 

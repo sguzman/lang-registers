@@ -9,7 +9,9 @@ Develop a speculative English register for educational literature that feels att
 - [x] Describe a provisional [profile](../../profiles/reader-centered-explanatory-prose/README.md).
 - [x] Write [three comparable passages](examples.md) about the same technical idea.
 - [x] Record evidence and limits in the profile.
-- [ ] Gather the reader’s impressions of the passages and revise the profile accordingly.
+- [x] Record the reader’s preference for conversation and emotional salience, and revise the profile.
+- [x] Add a combined passage to the [comparison](examples.md).
+- [ ] Gather impressions of the revised passage when the reader wishes to continue.
 
 ## Scope
 
@@ -17,8 +19,8 @@ Compare tone, pacing and explanation in prose. Keep technical meaning constant a
 
 ## Open questions
 
-The preferred balance of direct address and reflective cadence remains open. We do not yet know whether any passage improves later recall. Reader impressions can guide the next draft without being treated as proof of retention.
+The reader prefers conversational inclusion and the emotional salience of B. C alone was unsatisfying. Its explicit steps may work if the surrounding prose supplies conversation and emotional catharsis. The preferred balance remains open. We do not yet know whether any passage improves later recall. Reader impressions can guide the next draft without being treated as proof of retention.
 
 ## Status
 
-Active. The first set of passages is ready for reader feedback. Continue by revising the preferred passage and recording what changed. Keep assessment work parked.
+Active. The revised profile and passage D are ready for another reading. Continue from the reader’s impressions when available. Keep assessment work parked.

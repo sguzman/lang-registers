@@ -1,4 +1,4 @@
-# First comparison
+# Comparison and revision
 
 These original passages explain the same example. A program caches a costly result. When the underlying data changes, the saved result can become stale. Expiration or invalidation can reduce staleness, with guarantees depending on the design.
 
@@ -20,6 +20,18 @@ A cache is a place to keep a result for reuse. First, the program calculates the
 
 Now suppose the source data changes. The copy does not change automatically. It may be stale, which means it no longer reflects the source. The program can invalidate the copy when it learns of the change, or set an expiration time. Neither choice alone guarantees that every read sees the latest value. The required freshness determines the design.
 
+## D · Conversational and reflective
+
+Suppose you ask a program to calculate a result, and it takes a little while. Then you need the same answer again. There’s a certain relief in discovering that the work has already been done. A cache lets the program keep a copy and use it when the result is requested again.
+
+But think of the awkward moment when you reach for that saved answer and realize the facts behind it have changed. The copy hasn’t changed with them. We call that a stale result. It can look perfectly ordinary while quietly giving you yesterday’s answer.
+
+The program can discard the copy when it learns of a change, or let it expire after a set time. Those choices reduce how long an old answer may be used, but neither alone promises that every read is current. How fresh the answer needs to be depends on what you are using it for. That is the part worth deciding before you trust the shortcut.
+
 ## What to notice
 
-A uses direct address and points out the catch. B gives the thought more room and uses a reflective turn. C makes the sequence and causal links explicit. The reader can prefer a mixture or identify a sentence that loses them. No response to a technical question is required.
+A uses direct address and points out the catch. B gives the thought more room and uses a reflective turn. C makes the sequence and causal links explicit.
+
+The reader favored conversation and B’s emotional salience. C on its own felt less satisfying, though its explicit reasoning may work when the surrounding prose includes the reader and offers emotional resonance. D tries that combination. Its emotional movement comes from the relief of reuse and the unease of a stale answer.
+
+D remains a draft. The reader can prefer a mixture or describe a sentence that loses them. No response to a technical question is required.
