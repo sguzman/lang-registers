@@ -12,7 +12,9 @@ Develop a speculative English register for educational literature that feels att
 - [x] Record the reader’s preference for conversation and emotional salience, and revise the profile.
 - [x] Add a combined passage to the [comparison](examples.md).
 - [x] Prepare a [short reading pilot](pilot-01.md) with two placements of emotional reflection.
-- [ ] Gather impressions of the pilot when the reader wishes to continue.
+- [x] Record the preference for B’s separate reflection and the report of poor retention on both passages.
+- [x] Prepare a [worked example and recap](pilot-02.md) with reflection after the explanation.
+- [ ] Gather impressions of the revised approach when the reader wishes to continue.
 
 ## Scope
 
@@ -20,8 +22,8 @@ Compare tone, pacing and explanation in prose. Keep technical meaning constant a
 
 ## Open questions
 
-The reader prefers conversational inclusion and the emotional salience of B. C alone was unsatisfying. Its explicit steps may work if the surrounding prose supplies conversation and emotional catharsis. The preferred balance remains open. We do not yet know whether any passage improves later recall. Reader impressions can guide the next draft without being treated as proof of retention.
+The reader prefers conversational inclusion and the emotional salience of the reflective passage. In the first pilot, B’s separate reflection felt more digestible, while both passages were reportedly hard to retain. The next draft separates the reflection and adds a concrete trace and a short recap. We do not yet know whether this supports later recall.
 
 ## Status
 
-Active. The two pilot passages are ready to read. Use voluntary impressions to revise the profile. Keep assessment work parked.
+Active. The second pilot is ready. Use voluntary impressions to revise the profile. Keep assessment work parked.

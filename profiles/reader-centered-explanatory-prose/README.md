@@ -13,8 +13,8 @@ Contemporary English for sustained educational reading, especially technical sub
 | Address | Use a conversational voice that includes the reader in the unfolding explanation. Address them as a capable partner and make room for an implied exchange. Avoid manufactured intimacy. |
 | Vocabulary | Keep the proper technical term. Explain it at the point where it earns its place, using familiar words alongside it. |
 | Syntax | Alternate a spacious explanatory sentence with a short sentence at a moment of recognition. Keep the relationships between clauses visible. |
-| Sequence | Begin with a concrete reason to care, trace the mechanism in connected steps, then return to the original idea. Keep the reasoning explicit within the conversation or beside it. |
-| Emotional tone | Give the prose emotional salience through the stakes of the idea. Where appropriate, allow a moment of tension and release, or a reflective passage that offers catharsis. Notice where a reader might lose the thread and supply the missing connection. |
+| Sequence | Begin with a concrete case, trace the mechanism in connected steps, and return to the central idea in a brief recap. Place any emotional reflection after the explanation. |
+| Emotional tone | Offer a separate reflective passage after the explanation when it adds value. Allow tension and release or catharsis without interrupting the technical reasoning. Notice where a reader might lose the thread and supply the missing connection. |
 | Examples | Reuse one example long enough to develop it. Let the details carry the explanation and keep decorative narrative subordinate to the idea. |
 | Depth | Preserve assumptions, edge cases and uncertainty. Adjust pacing and explicitness before shortening the substance. |
 
@@ -22,7 +22,9 @@ Contemporary English for sustained educational reading, especially technical sub
 
 The reader prefers a conversational tone and the emotional salience of the reflective passage. The step-by-step passage felt insufficient on its own. Its explicit reasoning may work when the surrounding prose includes the reader in the conversation and provides emotional resonance or catharsis.
 
-This is a preference for the experience of the prose. It does not establish which version improves later recall. The next draft should preserve the mechanism and technical depth while trying a warmer, more reflective voice. How much emotional expression belongs in a technical explanation remains open.
+In the [first reading pilot](../../campaigns/reader-centered-explanation/pilot-01.md), the reader preferred B’s separate reflection because it felt more digestible. The reader reported retaining the information poorly in both versions. The current preference is to keep emotional reflection after the technical explanation, where it can stand on its own.
+
+Digestibility and recall are separate observations. The next draft retains the conversational voice and technical depth, with a concrete example and a brief recap to see whether the reasoning is easier to carry forward. Its effect on retention remains unknown.
 
 ## A possible passage
 
@@ -34,7 +36,7 @@ This is original illustrative prose. See the [comparison and revised passage](..
 
 ## Boundaries
 
-Do not claim to know what a reader feels, promise retention, or use praise as a substitute for explanation. Avoid repetitive reassurance, invented personal details and a story that competes with the subject. Emotional passages can be separate from the technical steps when that makes the explanation easier to follow. If a passage needs mathematics or code, explain the actual steps and assumptions. There is no required quiz, exercise or response embedded in the reading.
+Do not claim to know what a reader feels, promise retention, or use praise as a substitute for explanation. Avoid repetitive reassurance, invented personal details and a story that competes with the subject. Prefer a separate reflection after the technical steps. Omit it when it adds little. Treat this as the current reader preference, open to revision. If a passage needs mathematics or code, explain the actual steps and assumptions. There is no required quiz, exercise or response embedded in the reading.
 
 ## Evidence and uncertainty
 
