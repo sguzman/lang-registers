@@ -9,5 +9,7 @@
 | [Contemporary Tapatío Spanish](profiles/tapatio-guadalajara-spanish/README.md) | Proposed | Deeper study as prioritized |
 | [Accessible academic exposition](profiles/accessible-academic-exposition/README.md) | Proposed | Deeper study as prioritized |
 | [Victorian introspective romantic fiction](profiles/victorian-introspective-romantic-fiction/README.md) | Complete | Sample confirmed; stylistic preferences recorded |
+| [Reader-centered explanation](campaigns/reader-centered-explanation/README.md) | Active | First comparison ready for feedback; assessments parked |
 
 Statuses are proposed, planned, active, complete, or blocked. Record the reason for a block and link results.
+

@@ -8,5 +8,7 @@
 | [Contemporary Tapatío Spanish](tapatio-guadalajara-spanish/README.md) | Spanish · Guadalajara, Mexico | Initial |
 | [Accessible academic exposition](accessible-academic-exposition/README.md) | English initially · adaptable | Initial |
 | [Victorian introspective romantic fiction](victorian-introspective-romantic-fiction/README.md) | English · 19th-century fiction | User-calibrated |
+| [Reader-centered explanatory prose](reader-centered-explanatory-prose/README.md) | English · speculative educational prose | Working draft |
 
 Profiles can overlap. Distinguish register, dialect, language, genre and individual style. Use stable lowercase hyphenated names and link related profiles.
+
