@@ -24,7 +24,7 @@ The reader prefers a conversational tone and the emotional salience of the refle
 
 In the [first reading pilot](../../campaigns/reader-centered-explanation/pilot-01.md), the reader preferred B’s separate reflection because it felt more digestible. The reader reported retaining the information poorly in both versions. The current preference is to keep emotional reflection after the technical explanation, where it can stand on its own.
 
-Digestibility and recall are separate observations. The next draft retains the conversational voice and technical depth, with a concrete example and a brief recap to see whether the reasoning is easier to carry forward. Its effect on retention remains unknown.
+Digestibility and recall are separate observations. The [worked example](../../campaigns/reader-centered-explanation/pilot-02.md) adds a concrete trace and recap. The [longer lesson](../../campaigns/reader-centered-explanation/pilot-03.md) carries the same idea into a related situation. Neither has been shown to improve retention.
 
 ## A possible passage
 
@@ -46,4 +46,4 @@ Do not claim to know what a reader feels, promise retention, or use praise as a 
 
 ## Related work
 
-[Accessible academic exposition](../accessible-academic-exposition/README.md) already emphasizes clear mechanisms. [Victorian introspective romantic fiction](../victorian-introspective-romantic-fiction/README.md) supplies an example of sustained reflective cadence. This profile explores how much of that cadence can support technical learning. The [reader-centered campaign](../../campaigns/reader-centered-explanation/README.md) records the open choices.
+[Accessible academic exposition](../accessible-academic-exposition/README.md) already emphasizes clear mechanisms. [Victorian introspective romantic fiction](../victorian-introspective-romantic-fiction/README.md) supplies an example of sustained reflective cadence. This profile explores how much of that cadence can support technical learning. The lesson pilots remain provisional. The [reader-centered campaign](../../campaigns/reader-centered-explanation/README.md) records the open choices.
