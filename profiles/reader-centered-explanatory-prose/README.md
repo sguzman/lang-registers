@@ -24,7 +24,7 @@ The reader prefers a conversational tone and the emotional salience of the refle
 
 In the [first reading pilot](../../campaigns/reader-centered-explanation/pilot-01.md), the reader preferred B’s separate reflection because it felt more digestible. The reader reported retaining the information poorly in both versions. The current preference is to keep emotional reflection after the technical explanation, where it can stand on its own.
 
-Digestibility and recall are separate observations. The [worked example](../../campaigns/reader-centered-explanation/pilot-02.md) adds a concrete trace and recap. The [longer lesson](../../campaigns/reader-centered-explanation/pilot-03.md) carries the same idea into a related situation. Neither has been shown to improve retention.
+Digestibility and recall are separate observations. The [worked example](../../campaigns/reader-centered-explanation/pilot-02.md) adds a concrete trace and recap. The [longer lesson](../../campaigns/reader-centered-explanation/pilot-03.md) carries the same idea into a related situation. Neither has been shown to improve retention. The reader found the longer lesson somewhat appealing. The [full chapter pilot](../../campaigns/reader-centered-explanation/pilot-04.md) extends the approach to a sustained technical lesson. Its effect on recall remains unknown.
 
 ## A possible passage
 
